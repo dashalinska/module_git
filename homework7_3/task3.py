@@ -3,7 +3,7 @@
 # гостей(за замовчуванням порожній).
 def invite_guests(holiday, guests=None):
     if not guests:
-        print("No guestes")
+        print("No guests")
         return
 
     for guest in guests:
